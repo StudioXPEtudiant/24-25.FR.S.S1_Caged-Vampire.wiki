@@ -1,0 +1,1 @@
+Welcome to the Caged-Vampire wiki!
