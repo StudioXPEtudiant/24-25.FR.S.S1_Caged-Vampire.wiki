@@ -32,19 +32,19 @@ La caméra est vue de côté elle n’est pas contrôlable par le joueur mais el
 
 # Boucles de gameplay
 ## Long terme
-* **Objectif** :
-* **Challenge** :
-* **Récompense** :
+* **Objectif** : Tuer toutes les cibles
+* **Challenge** : Bien gérer ses ressources
+* **Récompense** : Un tableau récapitulant les scores + une nouvelle mission
 
 ## Moyen terme
-* **Objectif** :
-* **Challenge** :
-* **Récompense** :
+* **Objectif** : Tuer ou esquiver les ennemis d'une salle
+* **Challenge** : Trouver le chemin le plus efficace pour éliminer ou esquiver les ennemis
+* **Récompense** : Accès à une nouvelle salle
 
 ## Court terme
-* **Objectif** :
-* **Challenge** :
-* **Récompense** :
+* **Objectif** : Tuer  ou esquiver un ennemi
+* **Challenge** : Comprendre son pattern pour l'éliminer ou l'esquiver
+* **Récompense** : Un certain nombre de point
 
 # Pitch
 Un jeu d'action-aventure en side-scrolling où le but est de réussir différentes missions en tant que tueur à gage grâce à notre arsenal de compétences vampirique.
