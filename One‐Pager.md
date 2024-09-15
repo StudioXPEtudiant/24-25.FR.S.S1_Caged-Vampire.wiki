@@ -47,5 +47,7 @@ La caméra est vue de côté elle n’est pas contrôlable par le joueur mais el
 * **Récompense** :
 
 # Pitch
+Un jeu d'action-aventure en side-scrolling où le but est de réussir différentes missions en tant que tueur à gage grâce à notre arsenal de compétences vampirique.
 
 # USP
+Un thriller vampirique
